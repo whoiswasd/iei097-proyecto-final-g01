@@ -1,0 +1,31 @@
+{
+  "particion": {
+    "entrenamiento": [
+      2022,
+      2023
+    ],
+    "prueba": [
+      2024,
+      2025
+    ]
+  },
+  "validacion": "StratifiedGroupKFold(5, shuffle=True) agrupado por id_persona",
+  "seleccion": "cobertura en validación temporal 2022 -> 2023; desempate por PR-AUC CV",
+  "semilla": 42,
+  "cupo_trimestral": 0.2,
+  "regla_no_repeticion": "elegible de nuevo 4 trimestres después del contacto",
+  "universo_metrica_principal": "personas de prueba no vistas en entrenamiento",
+  "numericas": [
+    "edad",
+    "horas_habituales",
+    "educacion_cine"
+  ],
+  "categoricas": [
+    "region",
+    "tipo_area",
+    "sexo",
+    "grupo_ocupacional",
+    "categoria_ocupacion",
+    "mes"
+  ]
+}

@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+exec_log.txt
+
+# modelos guardados por MLflow: pesan ~18 MB y se regeneran al ejecutar el notebook
+mlruns/*/models/
